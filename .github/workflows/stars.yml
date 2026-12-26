@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Bardli
+# SPDX-License-Identifier: GPL-3.0-only
+
+name: Star trend
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: star-trend
+jobs:
+  chart:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Record changes in the repository's star count
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh api "repos/$GITHUB_REPOSITORY" --jq .stargazers_count)
+          python3 .github/stars.py "$count"
+          git add -- .github/media/stars.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "docs: refresh Star trend"
+            git push origin HEAD:main
+          fi

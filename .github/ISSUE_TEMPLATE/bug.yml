@@ -1,0 +1,54 @@
+name: 反馈 Bug
+description: 操作偏移、动画不同步、日志或启动异常，也欢迎反馈其他问题。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢你帮我们改进指令台。**请先脱敏**，只分享必要片段。遮住双方战网昵称与 ID、账号、聊天、通知、个人路径和私人套牌信息。不要上传整份原始日志、凭据或完整桌面录屏。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题发生在哪一步？
+      options:
+        - 安装、编译或启动
+        - 窗口、权限或赛制检查
+        - 换牌、发现或回溯
+        - 抽牌、手牌位置或动画
+        - 攻击、出牌、技能或结束回合
+        - 日志、回执或中断恢复
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 你希望发生什么？实际发生了什么？
+      description: 请写下复现步骤、模式、回合、当地时间和时区。偶发一次也可以反馈。
+      placeholder: 例如，单人练习第 6 回合，抽牌后手里有 10 张。预期打出左起第 4 张，实际打出了第 5 张。动画还没结束，鼠标已经开始拖动。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 版本与窗口
+      description: 尽量填写已知信息。可附上脱敏后的 ./hs probe 或 ./hs check 输出。
+      value: |
+        发布版本或提交号、macOS、芯片、Python 版本：
+        炉石版本与语言：
+        全屏或窗口、主屏或外屏、窗口逻辑尺寸、显示缩放：
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 相关日志或回执（推荐）
+      description: |
+        复制 Power.log 中故障前后各约 15 秒，脱敏后另存为 .txt 拖到此处。保留时间戳、实体编号和事件顺序。
+        服务启动时 listening 行中的 journal 指向本局 JSONL。可附相关一行的 actions、result、gate_ms 和当时的 ./hs checkpoint 输出。换牌或出牌偏移请保留 opening_attempts 或 hand_attempts（如有）。启动失败请附终端报错。
+  - type: textarea
+    id: visual
+    attributes:
+      label: 鼠标与动画（选填）
+      description: |
+        画面与日志可能不同步。推荐附 5–10 秒局部录屏，覆盖动作前后，保留指针、手牌或目标区域，标出出错秒数。没有录屏可用前后两张局部截图或文字描述。
+        不必为取证重打天梯。请勿上传未脱敏的画面。
+      placeholder: 例如，视频第 3 秒新牌还在移动，光标已悬停在相邻牌上；当时没有切换窗口或移动鼠标。

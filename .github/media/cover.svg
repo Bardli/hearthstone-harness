@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+  <title id="title">炉石指令台 · Hearthstone Harness</title>
+  <desc id="desc">让你的 Codex 也能打炉石。三张星图卡牌在深蓝夜空下展开，中央的金色月亮照亮远山。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0b1824"/><stop offset=".56" stop-color="#102737"/><stop offset="1" stop-color="#143448"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".65" y2="1">
+      <stop stop-color="#ac8153"/><stop offset=".39" stop-color="#ffedb3"/><stop offset=".63" stop-color="#cf9853"/><stop offset="1" stop-color="#f9d89d"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".1" y2="1">
+      <stop stop-color="#12283e"/><stop offset=".47" stop-color="#327375"/><stop offset=".64" stop-color="#e3bb79"/><stop offset="1" stop-color="#155058"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#48d7c5" stop-opacity=".32"/><stop offset="1" stop-color="#4899ad" stop-opacity="0"/>
+    </radialGradient>
+    <path id="spark" d="M0-16Q1-1 12 0 1 1 0 16-1 1-12 0-1-1 0-16" fill="#ffda91"/>
+    <pattern id="dust" width="229" height="139" patternUnits="userSpaceOnUse">
+      <g fill="#bdf5f0">
+        <circle cx="53" cy="120" r="1.25"/><circle cx="154" cy="41" r="1"/><circle cx="209" cy="86" r=".7"/>
+        <circle cx="96" cy="72" r=".7"/><circle cx="17" cy="22" r=".9"/><circle cx="179" cy="131" r=".9"/>
+      </g>
+    </pattern>
+    <g id="back">
+      <rect x="-102" y="-147" width="204" height="294" rx="15" fill="#0b1c2e" stroke="url(#edge)" stroke-width="2.5"/>
+      <rect x="-94" y="-139" width="188" height="278" rx="10" fill="#174351" stroke="#50aaa2"/>
+      <path d="M0-130 88 0 0 130-88 0ZM0-105 76 0 0 105-76 0ZM-88-133Q-87-84-43-68M-88 133Q-87 84-43 68M88-133Q87-84 43-68M88 133Q87 84 43 68" fill="none" stroke="#abcca8"/>
+      <rect x="-91" y="-135" width="182" height="270" rx="9" fill="url(#dust)"/>
+      <circle r="64" fill="#102e41" stroke="#efc078"/><circle r="53" fill="none" stroke="#86d9c1" stroke-width="5" stroke-dasharray="1 6"/>
+      <path d="M0-79 10-12 48 0 10 12 0 79-10 12-48 0-10-12Z" fill="url(#edge)"/>
+      <use xlink:href="#spark" x="-67" y="-111"/><use xlink:href="#spark" x="67" y="-111"/>
+      <use xlink:href="#spark" x="-67" y="111"/><use xlink:href="#spark" x="67" y="111"/>
+    </g>
+    <clipPath id="arch"><path d="M-90 100V-38A90 90 0 0 1 90-38V100Q0 142-90 100Z"/></clipPath>
+    <clipPath id="page"><rect width="1440" height="460" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#page)">
+  <rect width="1440" height="460" rx="22" fill="url(#sky)"/>
+  <ellipse cx="1065" cy="230" rx="530" ry="395" fill="url(#halo)"/>
+  <rect width="1440" height="460" rx="22" fill="url(#dust)" opacity=".45"/>
+  <g fill="none" stroke="#89e7cf" opacity=".24" transform="translate(1060 247)">
+    <circle r="277"/><circle r="288" stroke-dasharray="2 9" stroke-width="4"/>
+    <ellipse rx="487" ry="136" transform="rotate(-23)"/>
+    <ellipse rx="438" ry="151" transform="rotate(27)"/>
+    <path d="M-410 0H380M0-247V213" stroke-dasharray="4 9"/>
+  </g>
+  <path fill="#081b29" opacity=".58" d="m480 460 130-50 65 9 116-55 138 26 166-36 140 32 55-34 80 21 70-40v105q0 22-22 22Z"/>
+  <g transform="translate(1060 231)">
+    <use xlink:href="#back" transform="translate(-124 19) rotate(-24)"/>
+    <use xlink:href="#back" transform="translate(124 19) rotate(24)"/>
+    <rect x="-117" y="-174" width="234" height="348" rx="21" fill="#091b2b" stroke="url(#edge)" stroke-width="4"/>
+    <rect x="-108" y="-165" width="216" height="330" rx="14" fill="#102e3a" stroke="#e7bc72"/>
+    <path d="M0-153 92-96V96L0 153-92 96V-96Z" fill="none" stroke="#d6a266"/>
+    <g clip-path="url(#arch)">
+      <rect x="-90" y="-128" width="180" height="252" fill="url(#water)"/>
+      <g fill="none" stroke="#ffdc92" opacity=".55" transform="translate(0 -12)">
+        <circle r="56"/><circle r="66" stroke-dasharray="2 5"/><circle r="88"/>
+        <path d="M0-104V0M-68-73 0 0 68-73M-88-38 0 0 88-38"/>
+      </g>
+      <circle cy="-12" r="43" fill="url(#edge)"/>
+      <path d="m-94 19 36-21 17 10 22-13 20 20 22-15 27 18 39-27 9 75H-94Z" fill="#457775"/>
+      <path d="m-95-15 29 39 19-8 27 22 28 4 19-21 13 6L76-1 95-10V93H-95Z" fill="#1b505a"/>
+      <path d="M-90 46H90V128H-90Z" fill="#0f3747"/>
+      <path d="M-48 46H50L5 50 27 53-19 58 25 60-9 63 14 66-21 70 9 73-10 75 6 80-33 75-4 71-26 68 2 64-31 61-6 56-32 52 3 50Z" fill="#f3c37c"/>
+      <path d="M-90 11-60 44-45 47-19 69-57 65-16 89 21 74 58 58 27 59 90 21V128H-90Z" fill="#0a2031"/>
+      <use xlink:href="#spark" x="0" y="-91"/><use xlink:href="#spark" transform="translate(0 101) scale(.66)"/>
+    </g>
+    <path d="M-90 100V-38A90 90 0 0 1 90-38V100Q0 142-90 100Z" fill="none" stroke="url(#edge)" stroke-width="2"/>
+    <g fill="#ecc77d"><circle cx="-90" cy="-144" r="4"/><circle cx="90" cy="-144" r="4"/><circle cx="-90" cy="144" r="4"/><circle cx="90" cy="144" r="4"/></g>
+  </g>
+  <use xlink:href="#spark" x="751" y="131"/><use xlink:href="#spark" x="1351" y="327"/>
+  <use xlink:href="#spark" transform="translate(1304 69) scale(.6)"/>
+  <use xlink:href="#spark" transform="translate(686 344) scale(.6)"/>
+  <g transform="translate(84 0)">
+    <use xlink:href="#spark" x="11" y="87"/>
+    <path d="M42 87H116" stroke="#e7bd81" stroke-width="2"/>
+    <text x="138" y="95" font-family="Menlo,Consolas,monospace" font-size="22" letter-spacing="3" fill="#e9c897">CODEX  /  macOS</text>
+    <text x="-5" y="224" font-family="Songti SC,STSong,SimSun,serif" font-weight="bold" font-size="99" letter-spacing="9" fill="#fff3d9">炉石指令台</text>
+    <text x="1" y="293" font-family="Georgia,serif" font-size="38" letter-spacing="1.5" fill="#dfbd84">Hearthstone Harness</text>
+    <text x="1" y="370" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="35" letter-spacing="1.5" fill="#a9dace">让你的 Codex 也能打炉石。</text>
+  </g>
+  </g>
+</svg>

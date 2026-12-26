@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="268" viewBox="0 0 1320 268" role="img" aria-labelledby="title desc">
+  <title id="title">性能与操作能力</title>
+  <desc id="desc">局面摘要节省 86.9% 的文本 Token。日志追加到状态输出中位数 59.6 毫秒。27 个密集手牌落点，每批最多 12 步。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".5">
+      <stop stop-color="#0b1b2a"/><stop offset="1" stop-color="#143946"/>
+    </linearGradient>
+    <pattern id="dust" width="137" height="113" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="53" r="1" fill="#d2faec"/><circle cx="108" cy="94" r="1.2" fill="#ffe0a1"/>
+    </pattern>
+  </defs>
+  <rect width="1320" height="268" rx="20" fill="url(#sky)"/>
+  <rect width="1320" height="268" rx="20" fill="url(#dust)" opacity=".32"/>
+  <path d="M330 40V228M660 40V228M990 40V228" stroke="#375661" stroke-width="2"/>
+  <g text-anchor="middle">
+    <g fill="#91d7c7" font-family="Menlo,Consolas,monospace" font-size="19" letter-spacing="3">
+      <text x="165" y="54">TOKENS</text><text x="495" y="54">LOG LATENCY</text>
+      <text x="825" y="54">HAND SLOTS</text><text x="1155" y="54">BATCH LIMIT</text>
+    </g>
+    <g fill="#ffdda1" font-family="Georgia,serif" font-size="76">
+      <text x="165" y="144">86.9<tspan font-size="53">%</tspan></text>
+      <text x="495" y="144">59.6<tspan font-size="40"> ms</tspan></text>
+      <text x="825" y="144">27</text><text x="1155" y="144">12</text>
+    </g>
+    <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="26" fill="#fff4de">
+      <text x="165" y="197">局面文本用量降幅</text><text x="495" y="197">日志更新中位延迟</text>
+      <text x="825" y="197">独立校准的手牌位</text><text x="1155" y="197">单批操作步数上限</text>
+    </g>
+    <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#a5bfca">
+      <text x="165" y="233">408 条状态 · 摘要对比</text><text x="495" y="233">20 次本机合成更新</text>
+      <text x="825" y="233">8 + 9 + 10 张手牌</text><text x="1155" y="233">逐步核对游戏回执</text>
+    </g>
+  </g>
+</svg>

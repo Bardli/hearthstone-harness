@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="34" viewBox="0 0 175 34" role="img" aria-labelledby="title">
+  <title id="title">GNU General Public License v3.0 only</title>
+  <rect width="175" height="34" rx="7" fill="#132e3b"/>
+  <g fill="none" stroke="#eac487" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M15 7h11l5 5v15H15zM26 7v6h5M19 17h8M19 21h6"/>
+  </g>
+  <text x="43" y="22.5" font-family="Menlo,Consolas,monospace" font-size="15" fill="#ffe1a6">GPL-3.0-only</text>
+</svg>

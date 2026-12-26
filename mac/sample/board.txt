@@ -1,0 +1,77 @@
+
+D 18:00:00.1000000 GameState.DebugPrintPower() - CREATE_GAME
+D 18:00:00.1000001 GameState.DebugPrintPower() -     GameEntity EntityID=1
+D 18:00:00.1000002 GameState.DebugPrintPower() -         tag=TURN value=1
+D 18:00:00.1000003 GameState.DebugPrintPower() -         tag=STATE value=RUNNING
+D 18:00:00.1000004 GameState.DebugPrintPower() -     Player EntityID=2 PlayerID=1 GameAccountId=[hi=1 lo=1]
+D 18:00:00.1000005 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:00:00.1000006 GameState.DebugPrintPower() -         tag=HERO_ENTITY value=64
+D 18:00:00.1000007 GameState.DebugPrintPower() -         tag=RESOURCES value=8
+D 18:00:00.1000008 GameState.DebugPrintPower() -         tag=RESOURCES_USED value=0
+D 18:00:00.1000009 GameState.DebugPrintPower() -     Player EntityID=3 PlayerID=2 GameAccountId=[hi=1 lo=2]
+D 18:00:00.1000010 GameState.DebugPrintPower() -         tag=CONTROLLER value=2
+D 18:00:00.1000011 GameState.DebugPrintPower() -         tag=HERO_ENTITY value=66
+D 18:00:00.1000012 GameState.DebugPrintGame() - PlayerID=1, PlayerName=FixturePlayer
+D 18:00:00.1000013 GameState.DebugPrintGame() - PlayerID=2, PlayerName=Innkeeper
+D 18:00:00.1000013 GameState.DebugPrintEntityChoices() - id=987 Player=FixturePlayer TaskList=6 ChoiceType=MULLIGAN CountMin=0 CountMax=3
+D 18:00:00.1000013 GameState.SendChoices() - id=987 ChoiceType=MULLIGAN
+D 18:00:00.1000014 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=64 CardID=HERO_01
+D 18:00:00.1000015 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:00:00.1000016 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:00:00.1000017 GameState.DebugPrintPower() -         tag=CARDTYPE value=HERO
+D 18:00:00.1000018 GameState.DebugPrintPower() -         tag=HEALTH value=30
+D 18:00:00.1000019 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=65 CardID=CS2_102
+D 18:00:00.1000020 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:00:00.1000021 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:00:00.1000022 GameState.DebugPrintPower() -         tag=CARDTYPE value=HERO_POWER
+D 18:00:00.1000023 GameState.DebugPrintPower() -         tag=COST value=2
+D 18:00:00.1000024 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=66 CardID=HERO_08
+D 18:00:00.1000025 GameState.DebugPrintPower() -         tag=CONTROLLER value=2
+D 18:00:00.1000026 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:00:00.1000027 GameState.DebugPrintPower() -         tag=CARDTYPE value=HERO
+D 18:00:00.1000028 GameState.DebugPrintPower() -         tag=HEALTH value=20
+D 18:00:00.1000029 GameState.DebugPrintPower() - TAG_CHANGE Entity=FixturePlayer tag=CURRENT_PLAYER value=1
+D 18:00:00.1000030 GameState.DebugPrintPower() - TAG_CHANGE Entity=GameEntity tag=STEP value=MAIN_ACTION
+
+D 18:01:00.0000001 GameState.DebugPrintPower() - TAG_CHANGE Entity=66 tag=DAMAGE value=8
+D 18:01:00.0000002 GameState.DebugPrintPower() - TAG_CHANGE Entity=66 tag=ARMOR value=3
+D 18:01:00.0000003 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=80 CardID=EX1_001
+D 18:01:00.0000004 GameState.DebugPrintPower() -         tag=CONTROLLER value=2
+D 18:01:00.0000005 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:01:00.0000006 GameState.DebugPrintPower() -         tag=ZONE_POSITION value=1
+D 18:01:00.0000007 GameState.DebugPrintPower() -         tag=CARDTYPE value=MINION
+D 18:01:00.0000008 GameState.DebugPrintPower() -         tag=ATK value=2
+D 18:01:00.0000009 GameState.DebugPrintPower() -         tag=HEALTH value=3
+D 18:01:00.0000010 GameState.DebugPrintPower() -         tag=TAUNT value=1
+D 18:01:00.0000011 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=21 CardID=M1
+D 18:01:00.0000012 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:01:00.0000013 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:01:00.0000014 GameState.DebugPrintPower() -         tag=ZONE_POSITION value=1
+D 18:01:00.0000015 GameState.DebugPrintPower() -         tag=CARDTYPE value=MINION
+D 18:01:00.0000016 GameState.DebugPrintPower() -         tag=ATK value=3
+D 18:01:00.0000017 GameState.DebugPrintPower() -         tag=HEALTH value=3
+D 18:01:00.0000018 GameState.DebugPrintPower() -         tag=RUSH value=1
+D 18:01:00.0000019 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=22 CardID=M2
+D 18:01:00.0000020 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:01:00.0000021 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:01:00.0000022 GameState.DebugPrintPower() -         tag=ZONE_POSITION value=2
+D 18:01:00.0000023 GameState.DebugPrintPower() -         tag=CARDTYPE value=MINION
+D 18:01:00.0000024 GameState.DebugPrintPower() -         tag=ATK value=8
+D 18:01:00.0000025 GameState.DebugPrintPower() -         tag=HEALTH value=8
+D 18:01:00.0000026 GameState.DebugPrintPower() -     FULL_ENTITY - Creating ID=23 CardID=M3
+D 18:01:00.0000027 GameState.DebugPrintPower() -         tag=CONTROLLER value=1
+D 18:01:00.0000028 GameState.DebugPrintPower() -         tag=ZONE value=PLAY
+D 18:01:00.0000029 GameState.DebugPrintPower() -         tag=ZONE_POSITION value=3
+D 18:01:00.0000030 GameState.DebugPrintPower() -         tag=CARDTYPE value=MINION
+D 18:01:00.0000031 GameState.DebugPrintPower() -         tag=ATK value=7
+D 18:01:00.0000032 GameState.DebugPrintPower() -         tag=HEALTH value=5
+D 18:01:00.0000033 GameState.DebugPrintOptions() - id=10
+D 18:01:00.0000034 GameState.DebugPrintOptions() -   option 0 type=END_TURN mainEntity= error=NONE errorParam=
+D 18:01:00.0000035 GameState.DebugPrintOptions() -   option 1 type=POWER mainEntity=21 error=NONE errorParam=
+D 18:01:00.0000036 GameState.DebugPrintOptions() -     target 0 80 error=NONE errorParam=
+D 18:01:00.0000037 GameState.DebugPrintOptions() -   option 2 type=POWER mainEntity=22 error=NONE errorParam=
+D 18:01:00.0000038 GameState.DebugPrintOptions() -     target 0 80 error=NONE errorParam=
+D 18:01:00.0000039 GameState.DebugPrintOptions() -     target 1 66 error=NONE errorParam=
+D 18:01:00.0000040 GameState.DebugPrintOptions() -   option 3 type=POWER mainEntity=23 error=NONE errorParam=
+D 18:01:00.0000041 GameState.DebugPrintOptions() -     target 0 80 error=NONE errorParam=
+D 18:01:00.0000042 GameState.DebugPrintOptions() -     target 1 66 error=NONE errorParam=

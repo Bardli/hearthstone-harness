@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="508" viewBox="0 0 1440 508" role="img" aria-labelledby="title desc">
+  <title id="title">悬浮窗示意 · 从执行到停手</title>
+  <desc id="desc">左侧显示我方回合、两步操作和确认记录。按空格后右侧标题变为橙色，保留最近四条记录，等待明确恢复。所有数据均为示例。</desc>
+  <defs>
+    <clipPath id="bounds"><rect width="1440" height="508" rx="22"/></clipPath>
+    <linearGradient id="sky" x2=".9" y2=".4">
+      <stop stop-color="#112738"/><stop offset=".5" stop-color="#215263"/><stop offset="1" stop-color="#13293e"/>
+    </linearGradient>
+    <radialGradient id="horizon">
+      <stop stop-color="#f2bc72" stop-opacity=".76"/><stop offset=".5" stop-color="#72bcb2" stop-opacity=".42"/><stop offset="1" stop-color="#467784" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff2bd"/><stop offset="1" stop-color="#ebbd7c"/>
+    </linearGradient>
+    <pattern id="dust" width="195" height="117" patternUnits="userSpaceOnUse">
+      <g fill="#c6eee5"><circle cx="22" cy="53" r="1.2"/><circle cx="100" cy="90" r=".9"/><circle cx="73" cy="11" r=".75"/><circle cx="171" cy="68" r=".95"/></g>
+    </pattern>
+    <path id="star" d="M0-13Q1-1 10 0 1 1 0 13-1 1-10 0-1-1 0-13" fill="#ffda91"/>
+    <!-- The panel uses a 252 by 152 point viewBox, enlarged for the README. -->
+    <g id="panel">
+      <rect x="0" y="4" width="252" height="152" rx="11" fill="#021221" opacity=".25"/>
+      <rect width="252" height="152" rx="11" fill="#101923" fill-opacity=".88" stroke="#b9e4ff" stroke-opacity=".24"/>
+      <g font-size="12" fill="#dde7f7">
+        <text x="12" y="68">14:32:07　已提交 2 步</text>
+        <text x="12" y="83">14:32:07　攻击 英雄 → 英雄</text>
+        <text x="12" y="98">14:32:09　英雄技能</text>
+        <text x="12" y="113">14:32:10　✓ 已确认 2 步</text>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#bounds)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+    <rect width="1440" height="508" fill="url(#sky)"/>
+    <ellipse cx="720" cy="432" rx="722" ry="374" fill="url(#horizon)"/>
+    <rect width="1440" height="508" fill="url(#dust)" opacity=".7"/>
+    <g fill="none" stroke="#b3e9d9" stroke-opacity=".23">
+      <circle cx="720" cy="378" r="332"/><circle cx="720" cy="378" r="345" stroke-dasharray="2 8"/>
+      <path d="M0 80Q720 384 1440 80M0 0Q720 110 1440 0"/>
+    </g>
+    <use xlink:href="#star" x="720" y="46"/><use xlink:href="#star" x="51" y="121"/><use xlink:href="#star" x="1389" y="121"/>
+    <g fill="none" stroke="#ffdc99" opacity=".48">
+      <circle cx="720" cy="445" r="89"/><circle cx="720" cy="445" r="104" stroke-dasharray="2 6"/>
+    </g>
+    <circle cx="720" cy="445" r="67" fill="url(#gold)"/>
+    <path d="M0 345 174 366 301 332 540 388 580 376 648 422 670 416 704 437 743 419 769 427 820 385 852 402 1058 301 1440 391V508H0Z" fill="#305e65"/>
+    <path d="M0 390 151 351 251 391 417 362 531 433 591 414 696 467 751 451 816 423 858 430 964 381 1035 423 1191 373 1440 348V508H0Z" fill="#194152"/>
+    <path d="M0 405 182 459 294 417 446 465 511 446 652 473 706 484 849 454 896 466 1011 421 1162 453 1287 410 1440 437V508H0Z" fill="#0d2231"/>
+    <g font-size="21" letter-spacing="3" font-family="Menlo,Consolas,monospace">
+      <text x="88" y="65" fill="#a9f2d8">01  /  LIVE</text>
+      <text x="848" y="65" fill="#ffd4a4">02  /  STOPPED</text>
+    </g>
+    <g transform="translate(88 91) scale(2)">
+      <use xlink:href="#panel"/>
+      <g font-weight="600">
+        <circle cx="16" cy="19.5" r="3.6" fill="#83e7c1"/>
+        <text x="25" y="24" fill="#83e7c1" font-size="12">CODEX　 /　 炉石指令台</text>
+        <text x="12" y="48" fill="#fff" font-size="15">第 6 回合　·　我方回合</text>
+      </g>
+      <text x="12" y="139" font-size="11" font-weight="500" fill="#b0c2d8">空格停手　·　鼠标可穿透</text>
+    </g>
+    <g transform="translate(848 91) scale(2)">
+      <use xlink:href="#panel"/>
+      <g font-weight="600">
+        <circle cx="16" cy="19.5" r="3.6" fill="#ffb491"/>
+        <text x="25" y="24" fill="#ffb491" font-size="12">已停手　 /　 SPACE</text>
+        <text x="12" y="48" fill="#fff" font-size="15">已停手　·　等待明确恢复</text>
+      </g>
+      <text x="12" y="139" font-size="11" font-weight="500" fill="#b0c2d8">已锁定　·　在 Codex 中说「继续」</text>
+    </g>
+    <g transform="translate(720 226)" text-anchor="middle">
+      <rect x="-70" y="-30" width="140" height="60" rx="11" fill="#795938"/>
+      <rect x="-70" y="-36" width="140" height="60" rx="11" fill="url(#gold)" stroke="#fff1c3" stroke-width="2"/>
+      <text x="2" y="2" font-family="Menlo,Consolas,monospace" font-size="24" font-weight="bold" letter-spacing="3" fill="#182d3c">SPACE</text>
+      <path d="M-52 68H52M39 56 52 68 39 80" stroke="#ffe5ac" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+</svg>

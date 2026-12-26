@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="346" viewBox="0 0 1320 346" role="img" aria-labelledby="title desc">
+  <title id="title">Codex、指令台和炉石客户端如何配合</title>
+  <desc id="desc">Codex 读取指令台提供的局面，提交计划。指令台检查目标并在前台操作客户端。客户端写入 Power.log，指令台据此更新局面并回传结果。</desc>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.3" fill="#dbd5c7"/>
+    </pattern>
+    <marker id="right" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L7 4 0 8 2 4Z" fill="#99632e"/>
+    </marker>
+    <marker id="left" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L7 4 0 8 2 4Z" fill="#21736c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1318" height="344" rx="19" fill="#faf6eb" stroke="#d8d4c3" stroke-width="2"/>
+  <rect width="1320" height="346" rx="19" fill="url(#grid)"/>
+  <g stroke="#91aca4" stroke-width="2" fill="#fffdf6">
+    <rect x="38" y="54" width="270" height="238" rx="20"/>
+    <rect x="1012" y="54" width="270" height="238" rx="20"/>
+    <rect x="510" y="33" width="300" height="280" rx="25" fill="#103343" stroke="#103343"/>
+    <rect x="519" y="42" width="282" height="262" rx="17" fill="none" stroke="#ae9767"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <g stroke="#19645e">
+      <path d="M171 84Q178 113 204 116Q178 120 171 148Q165 120 140 116Q165 113 171 84Z" fill="#c6e5d8"/>
+      <path d="M197 84v16m-8-8h16"/>
+      <rect x="1108" y="91" width="78" height="50" rx="6"/>
+      <path d="M1147 141v11m-16 0h32m-33-35h9m-4-5v10m19-1h2m6-9h2"/>
+    </g>
+    <path d="M631 91h58m-58 22h58m-58 22h58" stroke="#8ccebf"/>
+    <g fill="#f7d191" stroke="#103343"><circle cx="647" cy="91" r="9"/><circle cx="674" cy="113" r="9"/><circle cx="655" cy="135" r="9"/></g>
+    <path d="M324 138H490" stroke="#99632e" marker-end="url(#right)"/>
+    <path d="M830 138H996" stroke="#99632e" marker-end="url(#right)"/>
+    <path d="M492 210H326" stroke="#21736c" marker-end="url(#left)"/>
+    <path d="M996 210H830" stroke="#21736c" marker-end="url(#left)"/>
+  </g>
+  <g text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <g font-size="36" font-weight="600" fill="#103343">
+      <text x="173" y="204">Codex</text><text x="660" y="204" fill="#ffe3ac">炉石指令台</text><text x="1147" y="204">炉石客户端</text>
+    </g>
+    <g font-size="24" fill="#365864">
+      <text x="173" y="247">选择卡牌和目标</text><text x="660" y="247" fill="#aae3d5">检查动作与回执</text><text x="1147" y="247">执行并结算</text>
+    </g>
+    <g font-size="24" fill="#825626">
+      <text x="408" y="115">操作计划</text><text x="913" y="115">前台点击与拖拽</text>
+    </g>
+    <g font-size="24" fill="#1b665f">
+      <text x="408" y="252">局面与结果</text><text x="913" y="252">Power.log</text>
+    </g>
+  </g>
+</svg>

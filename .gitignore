@@ -1,0 +1,26 @@
+# Generated on this Mac
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+mac/native
+mac/overlay
+
+# Personal notes, secrets and session data
+对局经验.md
+local/
+.env*
+*.log
+*.pending
+*.jsonl
+captures/
+*.png
+*.jpg
+*.heic
+
+# User-supplied card data
+/assets/
+cards.json
+cards.json.gz
+card-rules*.json
+card-rules*.json.gz
